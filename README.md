@@ -15,14 +15,14 @@ and deletes itself when the **ESC** key is pressed.
 ## Compilation
 
 ```powershell
-g++ -O2 -mwindows virus.cpp -o virus.exe -ladvapi32 -lshell32
+g++ -O2 -mwindows Task Manager lock.cpp -o Task Manager lock.exe -ladvapi32 -lshell32
 ```
 
 Requires MinGW (e.g., WinLibs).
 
 ## Usage
 
-1. Run `Task Manager lock..exe`.
+1. Run `Task Manager lock.exe`.
 2. To remove the program, press **ESC**—it will remove itself.
 
 ## Copyright
