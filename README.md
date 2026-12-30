@@ -22,7 +22,7 @@ Requires MinGW (e.g., WinLibs).
 
 ## Usage
 
-1. Run `virus.exe`.
+1. Run `Task Manager lock..exe`.
 2. To remove the program, press **ESC**—it will remove itself.
 
 ## Copyright
@@ -35,5 +35,3 @@ All rights reserved. See the [LICENSE](LICENSE) file.
 
 MIT — you may use, copy, modify, and distribute freely,
 provided you retain the authorship information.
-
-Translated with DeepL.com (free version)
