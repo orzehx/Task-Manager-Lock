@@ -1,5 +1,5 @@
 /*
- * wirus.cpp
+ * Task Manager lock.cpp
  * Copyright (c) 2026 silve
  * Licensed under the MIT License. See LICENSE file.
  */
