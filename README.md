@@ -27,7 +27,7 @@ Requires MinGW (e.g., WinLibs).
 
 ## Copyright
 
-Copyright (c) 2026 silve
+Copyright (c) 2026 adam223/orzehx/icar0s
 
 All rights reserved. See the [LICENSE](LICENSE) file.
 
