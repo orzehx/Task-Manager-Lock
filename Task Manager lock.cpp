@@ -1,6 +1,6 @@
 /*
  * Task Manager lock.cpp
- * Copyright (c) 2026 silve
+ * Copyright (c) 2026 adam223
  * Licensed under the MIT License. See LICENSE file.
  */
 
